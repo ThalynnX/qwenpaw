@@ -298,7 +298,7 @@ def _detect_running_service(
     _add_candidate(host, port)
     if last:
         _add_candidate(last.host, last.port)
-    _add_candidate("127.0.0.1", 8088)
+    _add_candidate("127.0.0.1", 19091)
 
     for base_url in candidates:
         result = _probe_service(base_url)

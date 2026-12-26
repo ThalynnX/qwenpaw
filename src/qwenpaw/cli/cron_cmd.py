@@ -28,7 +28,7 @@ def cron_group() -> None:
     "--base-url",
     default=None,
     help=(
-        "Override the API base URL (e.g. http://127.0.0.1:8088). "
+        "Override the API base URL (e.g. http://127.0.0.1:19091). "
         "If omitted, uses global --host and --port from config."
     ),
 )
