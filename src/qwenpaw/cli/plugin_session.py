@@ -164,7 +164,7 @@ class PluginSession:
             sdk.resources,
             sdk.logger,
             options.get("host", "127.0.0.1"),
-            options.get("port", 8088),
+            options.get("port", 19091),
             self.run,
             local_runtime_api,
         )

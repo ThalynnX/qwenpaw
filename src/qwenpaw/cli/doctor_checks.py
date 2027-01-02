@@ -1262,7 +1262,7 @@ def api_target_mismatch_note(cfg: Config, cli_base: str) -> str | None:
     if host is None and port is None:
         return None
     eff_host = host or "127.0.0.1"
-    eff_port = 8088 if port is None else port
+    eff_port = 19091 if port is None else port
     record = LastApiEndpoint(eff_host, eff_port, cfg.last_api.base_path)
     expected = deployment_url(eff_host, eff_port, record)
     got = cli_base.rstrip("/")

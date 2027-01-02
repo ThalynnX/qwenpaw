@@ -19,7 +19,7 @@ if TYPE_CHECKING:
     from ..config.utils import LastApiEndpoint
 
 
-DEFAULT_BASE_URL = "http://127.0.0.1:8088"
+DEFAULT_BASE_URL = "http://127.0.0.1:19091"
 
 
 def client(base_url: str) -> httpx.Client:
@@ -59,7 +59,7 @@ def resolve_base_url(ctx: click.Context, base_url: Optional[str]) -> str:
     options = ctx.obj or {}
     return deployment_url(
         options.get("host", "127.0.0.1"),
-        options.get("port", 8088),
+        options.get("port", 19091),
         options.get("last_api"),
     )
 
